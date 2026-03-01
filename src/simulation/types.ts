@@ -1,8 +1,11 @@
-const State = {
-    alive: 1,
-    dead: 0
-} as const
+type TaskOptions = {
+    seed: string
+    grid_width: number
+    grid_height: number
+    cell_size: number
+    threshold: number
+}
 
 export {
-    State
+    type TaskOptions
 }
